@@ -1,0 +1,45 @@
+analysis_task:
+  description: >
+    Analyze the financial situation for customer with ID: {customer_id}
+    Your analysis should include:
+    1. Current financial health assessment
+    2. Monthly savings potential
+    3. Debt-to-income ratio
+    4. Risk profile assessment
+    5. Key areas for improvement
+    Consider their complete financial profile to provide a thorough analysis.
+  expected_output: >
+    A detailed financial analysis report with the following sections in markdown format without '```':
+    - Customer Profile Summary
+    - Financial Health Overview
+    - Income and Expense Analysis
+    - Savings and Investment Analysis
+    - Debt Analysis
+    - Risk Profile Assessment
+    - Key Recommendations
+  agent: financial_advisor
+  output_file: analysis_task.md
+
+investment_task:
+  description: >
+    Create a comprehensive investment plan for achieving financial independence in 15 years. 
+    Use the previous financial analysis and current market research to provide specific recommendations.
+    The plan should:
+    1. Account for the customer's risk profile and current financial situation
+    2. Consider current market conditions and future outlook
+    3. Provide specific investment allocations across different asset classes
+    4. Include tax-saving strategies
+    5. Factor in inflation and long-term wealth creation
+    Focus on providing actionable recommendations with specific investment products 
+    and allocation percentages.
+  expected_output: >
+    A comprehensive investment recommendation report in markdown format without '```' including:
+    - Current Market Analysis
+    - Recommended Asset Allocation
+    - Specific Investment Products with Expected Returns
+    - Monthly Investment Targets
+    - Tax Saving Recommendations
+    - 15-Year Financial Independence Roadmap
+    - Risk Mitigation Strategies
+  agent: financial_advisor
+  output_file: investment_task.md

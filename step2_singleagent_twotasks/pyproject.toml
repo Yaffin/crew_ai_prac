@@ -1,0 +1,25 @@
+[project]
+name = "step2_singleagent_twotasks"
+version = "0.1.0"
+description = "step2_singleagent_twotasks using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.14.5",
+    "langtrace-python-sdk",
+    "setuptools<81"
+]
+[project.scripts]
+step2_singleagent_twotasks = "step2_singleagent_twotasks.main:run"
+run_crew = "step2_singleagent_twotasks.main:run"
+train = "step2_singleagent_twotasks.main:train"
+replay = "step2_singleagent_twotasks.main:replay"
+test = "step2_singleagent_twotasks.main:test"
+run_with_trigger = "step2_singleagent_twotasks.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

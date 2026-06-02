@@ -1,0 +1,25 @@
+[project]
+name = "step5_asynch_tasks"
+version = "0.1.0"
+description = "step5_asynch_tasks using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.14.5",
+    "setuptools<81"
+]
+
+[project.scripts]
+step5_asynch_tasks = "step5_asynch_tasks.main:run"
+run_crew = "step5_asynch_tasks.main:run"
+train = "step5_asynch_tasks.main:train"
+replay = "step5_asynch_tasks.main:replay"
+test = "step5_asynch_tasks.main:test"
+run_with_trigger = "step5_asynch_tasks.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"

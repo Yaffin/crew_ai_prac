@@ -1,0 +1,67 @@
+intake_task:
+  description: >
+    Perform a structured client intake for {client_name}.
+
+    Raw profile (capture every number clearly in your report):
+    - Age: {age}
+    - Monthly salary (₹): {salary}
+    - Monthly expenses (₹): {expenses}
+    - Current savings (₹): {savings}
+    - Outstanding home loan (₹): {home_loan}
+    - Target retirement age: {retirement_age}
+    - Stated risk preference: {risk_preference}
+    - Number of dependents: {dependents}
+
+    Calculate and state explicitly:
+    1. Monthly surplus (salary minus expenses)
+    2. Debt-to-income ratio (home loan vs annual income)
+    3. Years until retirement
+    4. Emergency fund gap (target = 6 × monthly expenses)
+    5. Risk profile summary (conservative / moderate / aggressive)
+  expected_output: >
+    A client intake report in markdown (no code fences) with sections:
+    - Client Snapshot (all input numbers in a table)
+    - Calculated Metrics (surplus, DTI, years to retire, emergency fund gap)
+    - Advisor Notes
+  agent: financial_advisor
+  output_file: intake_task.md
+
+tax_planning_task:
+  description: >
+    Create a tax-saving investment plan for {client_name} for the current Indian financial year.
+
+    Use the client's income, monthly surplus, risk preference, and loan situation to size
+    your recommendations. Base all ₹ amounts on the client profile available to you —
+    do not invent numbers.
+
+    Cover where applicable:
+    - Section 80C (PPF, ELSS, etc.)
+    - Section 80CCD / NPS
+    - Section 80D (health insurance)
+  expected_output: >
+    Tax planning report in markdown with:
+    - Client Profile Summary (key numbers used in your plan)
+    - Recommended Instruments (with ₹ amounts tied to surplus)
+    - Expected Tax Benefit Summary
+  agent: financial_advisor
+  output_file: tax_planning_task.md
+
+retirement_planning_task:
+  description: >
+    Build a retirement corpus plan for {client_name}.
+
+    Use the client's age, target retirement age, monthly surplus, current savings,
+    home loan, and risk preference to estimate corpus and SIP. Do not invent numbers.
+
+    Provide:
+    1. Estimated corpus needed at retirement (state assumptions)
+    2. Monthly SIP amount the client can afford
+    3. Asset allocation aligned with risk preference
+  expected_output: >
+    Retirement plan in markdown with:
+    - Client Profile Summary (key numbers used)
+    - Corpus Target and Assumptions
+    - Monthly SIP Recommendation
+    - Asset Allocation
+  agent: financial_advisor
+  output_file: retirement_planning_task.md

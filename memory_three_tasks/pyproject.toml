@@ -1,0 +1,25 @@
+[project]
+name = "memory_three_tasks"
+version = "0.1.0"
+description = "memory_three_tasks using crewAI"
+authors = [{ name = "Your Name", email = "you@example.com" }]
+requires-python = ">=3.10,<3.14"
+dependencies = [
+    "crewai[tools]==1.14.5",
+    "langtrace-python-sdk",
+    "setuptools<81"
+]
+[project.scripts]
+memory_three_tasks = "memory_three_tasks.main:run"
+run_crew = "memory_three_tasks.main:run"
+train = "memory_three_tasks.main:train"
+replay = "memory_three_tasks.main:replay"
+test = "memory_three_tasks.main:test"
+run_with_trigger = "memory_three_tasks.main:run_with_trigger"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.crewai]
+type = "crew"
